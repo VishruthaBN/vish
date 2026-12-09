@@ -98,6 +98,7 @@ terraform state list
 terraform show 
 
 
+IN CMD:
 docker pull anilkumarbh/abh-json:1.0 ( DELETE CONATINER IN DOCKEDR)
 docker images 
 docker rm -f devops-api
