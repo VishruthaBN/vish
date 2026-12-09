@@ -136,9 +136,11 @@ pm.test("Status 404", () => pm.response.to.have.status(404));
 
 
 
-
+where python (edit envi tehn new folder vs code then terminal)
 docker run -d -p 5000:5000 --restart=always --name local-registry registry:2
 localhost:5000/v2/_catalog 
 OPEN JENKINS NEW ITEM PIPELINE : https://github.com/VishruthaBN/Jenkins-Docker-CI
 localhost:5000/v2/dock/tags/list
 localhost:5000/v2/abh-app/tags/list (PUT NEW NAME IN CODE AND HERE IN DOCK PLACE )
+IN CMD: docker pull localhost:5000/dock:1 
+TO REMOVE: docker rmi localhost:5000/dock:1  
